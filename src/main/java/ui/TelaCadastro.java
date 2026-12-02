@@ -10,9 +10,7 @@ import ui.TelaLogin;
 
 public class TelaCadastro extends JFrame {
     JLabel rtlNome, rtlEmail, rtlSenha, rtlTelefone, titulo;
-    JFormattedTextField campo;
-    JTextField txtNome, txtEmail;
-    JFormattedTextField txtTelefone;
+    JTextField txtNome, txtEmail, txtTelefone;
     JPasswordField txtSenha;
     JButton cadastrar, login;
 
@@ -41,14 +39,8 @@ public class TelaCadastro extends JFrame {
 
         txtSenha = new JPasswordField(30);
 
-        txtTelefone = new JFormattedTextField();
-        try {
-            MaskFormatter mascara = new MaskFormatter("(##) #####-####");
-            mascara.setPlaceholderCharacter('_');
-            txtTelefone = new JFormattedTextField(mascara);
-        } catch (ParseException e) {
-            e.printStackTrace();
-        }
+        txtTelefone = new JTextField(15);
+
 
         cadastrar = new JButton("Cadastrar");
         login = new JButton("Já tem uma conta? Clique aqui para acessá-la");
